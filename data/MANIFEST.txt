@@ -1,0 +1,2 @@
+id	filename	md5	size	state
+09bde835-5a58-409f-b574-0a6dc57d78f1	09bde835-5a58-409f-b574-0a6dc57d78f1/cb9a0bb7-64d1-4fc6-9c3c-6f8ec74e0942.rna_seq.augmented_star_gene_counts.tsv	5447ca0595e24905bdf3e63691b021cf	4236146	validated

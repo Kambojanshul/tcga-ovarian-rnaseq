@@ -1,0 +1,9 @@
+data/combined_counts.csv
+data/TCGA_OV_counts.csv
+data/gene_reads_v10_ovary.gct.gz
+data/GSE26712*
+data/*.tar.gz
+data/GDCdata/
+data/gsea_output/
+data/TCGA_OV_clinical*
+data/GSE18521*
